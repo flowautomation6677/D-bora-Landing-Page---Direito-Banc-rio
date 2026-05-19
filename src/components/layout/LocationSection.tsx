@@ -18,11 +18,11 @@ export default function LocationSection() {
           <div className="flex flex-col gap-8">
             <div>
               <h3 className="text-brand-gold font-medium text-xl mb-4 flex items-center gap-3">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-7 h-7">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-7 h-7 flex-shrink-0">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
                 </svg>
-                Localização
+                Escritório Rio de Janeiro
               </h3>
               <p className="text-gray-300 text-lg leading-relaxed ml-10">
                 Avenida das Américas, 17150<br/>
@@ -30,6 +30,22 @@ export default function LocationSection() {
                 Recreio dos Bandeirantes<br/>
                 Rio de Janeiro - RJ<br/>
                 CEP: 22790-704
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-brand-gold font-medium text-xl mb-4 flex items-center gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-7 h-7 flex-shrink-0">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                Escritório Nova Iguaçu
+              </h3>
+              <p className="text-gray-300 text-lg leading-relaxed ml-10">
+                R. Otávio Tarquino, 410<br/>
+                Sala 911 - Centro<br/>
+                Nova Iguaçu - RJ<br/>
+                CEP: 26215-342
               </p>
             </div>
 
@@ -51,17 +67,39 @@ export default function LocationSection() {
             </div>
           </div>
 
-          {/* Mapa */}
-          <div className="w-full h-[350px] md:h-[450px] rounded-lg overflow-hidden shadow-lg shadow-black/40 border border-brand-gold/10">
-            <iframe 
-              src="https://www.google.com/maps?q=Av.+das+Américas,+17150+-+Recreio+dos+Bandeirantes,+Rio+de+Janeiro+-+RJ,+22790-704&output=embed" 
-              width="100%" 
-              height="100%" 
-              style={{ border: 0 }} 
-              allowFullScreen 
-              loading="lazy" 
-              referrerPolicy="no-referrer-when-downgrade"
-            ></iframe>
+          {/* Mapas */}
+          <div className="flex flex-col gap-6">
+            {/* Mapa Recreio */}
+            <div className="w-full h-[250px] md:h-[280px] rounded-lg overflow-hidden shadow-lg shadow-black/40 border border-brand-gold/10 relative">
+              <div className="absolute top-0 left-0 bg-brand-navy text-brand-gold px-4 py-2 text-sm font-medium z-10 rounded-br-lg border-b border-r border-brand-gold/20">
+                Rio de Janeiro
+              </div>
+              <iframe 
+                src="https://www.google.com/maps?q=Av.+das+Américas,+17150+-+Recreio+dos+Bandeirantes,+Rio+de+Janeiro+-+RJ,+22790-704&output=embed" 
+                width="100%" 
+                height="100%" 
+                style={{ border: 0 }} 
+                allowFullScreen 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            {/* Mapa Nova Iguaçu */}
+            <div className="w-full h-[250px] md:h-[280px] rounded-lg overflow-hidden shadow-lg shadow-black/40 border border-brand-gold/10 relative">
+              <div className="absolute top-0 left-0 bg-brand-navy text-brand-gold px-4 py-2 text-sm font-medium z-10 rounded-br-lg border-b border-r border-brand-gold/20">
+                Nova Iguaçu
+              </div>
+              <iframe 
+                src="https://www.google.com/maps?q=R.+Ot%C3%A1vio+Tarquino,+410+-+Centro,+Nova+Igua%C3%A7u+-+RJ,+26215-342&output=embed" 
+                width="100%" 
+                height="100%" 
+                style={{ border: 0 }} 
+                allowFullScreen 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
           </div>
         </div>
       </div>

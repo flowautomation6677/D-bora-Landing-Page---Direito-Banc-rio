@@ -39,15 +39,11 @@ export default function AuthorityBridge() {
           className="order-1 lg:order-2"
         >
           <h2 className="text-white font-heading font-medium leading-tight mb-8">
-            Você foca no seu negócio. Nós focamos em barrar o banco.
+            Especialista em Litígios contra Instituições Financeiras
           </h2>
 
           <p className="text-gray-300 font-body leading-relaxed text-base md:text-lg mb-8">
-            Não somos apenas advogados peticionando. Somos estrategistas em
-            defesa corporativa. Atuamos com extrema velocidade para embargar
-            execuções, barrar a penhora do seu faturamento e forçar as
-            instituições financeiras a renegociarem as dívidas em termos que a
-            sua operação consiga pagar.
+            Bancos possuem exércitos de advogados trabalhando para garantir o lucro deles a qualquer custo. Você precisa de uma defesa tática que conheça as falhas do sistema bancário. Nossa metodologia de análise técnica de contratos e defesa processual ativa serve tanto para blindar o CNPJ quanto para resgatar a dignidade do CPF.
           </p>
 
           <span className="text-brand-gold uppercase tracking-[0.15em] text-sm font-heading font-medium block">

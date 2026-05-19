@@ -4,9 +4,6 @@ import { motion } from "framer-motion";
 import { Shield } from "lucide-react";
 import Button from "@/components/ui/Button";
 
-const WHATSAPP_LINK =
-  "https://wa.me/5521996642328?text=Ol%C3%A1%2C%20preciso%20de%20uma%20an%C3%A1lise%20de%20risco%20para%20minha%20empresa.";
-
 export default function HeroSection() {
   return (
     <section className="relative bg-brand-navy min-h-[90vh] flex items-center overflow-hidden">
@@ -30,15 +27,12 @@ export default function HeroSection() {
 
           {/* Headline */}
           <h1 className="text-white font-heading font-medium leading-tight mb-6">
-            Sua operação travou por causa de um bloqueio judicial ou execução
-            bancária?
+            Chega de ser refém dos juros e bloqueios abusivos do seu banco.
           </h1>
 
           {/* Sub-headline */}
           <p className="text-gray-300 font-body text-lg md:text-xl leading-relaxed mb-10 max-w-2xl">
-            Proteja o caixa da sua empresa hoje. Aplicamos estratégias jurídicas
-            avançadas para suspender penhoras, liberar contas e reestruturar
-            passivos bancários.
+            Atuação jurídica especializada para destravar a operação da sua empresa ou proteger o patrimônio da sua família contra a asfixia financeira.
           </p>
 
           {/* CTA */}
@@ -46,9 +40,13 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
+            className="flex flex-col sm:flex-row gap-4"
           >
-            <Button href={WHATSAPP_LINK} variant="primary">
-              Analisar Risco da Minha Empresa Agora
+            <Button href="https://wa.me/5521996642328?text=Sou%20Empresa%20(CNPJ)%20-%20Quero%20Proteger%20meu%20Neg%C3%B3cio" variant="primary">
+              Sou Empresa (CNPJ) - Quero Proteger meu Negócio
+            </Button>
+            <Button href="https://wa.me/5521996642328?text=Sou%20Pessoa%20F%C3%ADsica%20(CPF)%20-%20Quero%20Proteger%20meus%20Bens" variant="ghost">
+              Sou Pessoa Física (CPF) - Quero Proteger meus Bens
             </Button>
           </motion.div>
 
